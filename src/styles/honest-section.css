@@ -1,0 +1,67 @@
+/* HONEST PRODUCT SECTION STYLES */
+
+.honest-section {
+  padding: 112px 0;
+  background-color: var(--bg-primary);
+  text-align: center;
+}
+
+.honest-container {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.honest-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 68px 52px;
+  box-shadow: 
+    0 0 0 1px rgba(255, 255, 255, 0.05) inset,
+    0 20px 48px -10px rgba(0, 0, 0, 0.6);
+  position: relative;
+  overflow: hidden;
+}
+
+.honest-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140px;
+  height: 4px;
+  background: linear-gradient(90deg, #34D399, #38BDF8, #A7F3D0);
+  border-radius: 0 0 6px 6px;
+}
+
+.honest-title {
+  font-size: clamp(1.85rem, 4vw, 2.5rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+}
+
+.honest-text {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  max-width: 660px;
+  margin: 0 auto;
+}
+
+/* Responsive Rules */
+@media (max-width: 768px) {
+  .honest-section {
+    padding: 64px 0;
+  }
+  .honest-card {
+    padding: 40px 24px;
+  }
+  .honest-text {
+    font-size: 1.05rem;
+  }
+}
+

@@ -1,0 +1,59 @@
+/* EASTER EGG TOAST STYLES */
+
+.easter-egg-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background-color: #0F172A;
+  color: #FFFFFF;
+  border: 1px solid #334155;
+  border-radius: var(--radius-md);
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--shadow-lg);
+  z-index: 9999;
+  animation: slideUpToast 300ms ease-out forwards;
+  font-family: var(--font-heading);
+  font-size: 0.9rem;
+}
+
+@keyframes slideUpToast {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.easter-egg-icon {
+  color: #34D399;
+}
+
+.easter-egg-text {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+}
+
+.easter-egg-close {
+  color: #94A3B8;
+  padding: 2px;
+  border-radius: 4px;
+  transition: color var(--transition-fast);
+}
+
+.easter-egg-close:hover {
+  color: #FFFFFF;
+}
+
+@media (max-width: 640px) {
+  .easter-egg-toast {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+  }
+}

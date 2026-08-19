@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables, if added later
+.env
+
+# Logs
+npm-debug.log*
